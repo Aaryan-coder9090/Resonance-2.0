@@ -121,6 +121,24 @@ export function HeroSection() {
             Featuring Transitron — a hardware circuit design challenge — and Spinovate — a creative engineering problem-solving competition.
           </motion.p>
 
+          {/* Event Details */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.4 }}
+            className="flex flex-col sm:flex-row gap-4 justify-center mb-8 text-slate-300"
+          >
+            <div className="flex items-center gap-2">
+              <span className="text-xl">📅</span>
+              <span className="text-sm md:text-base">16–17 April 2026</span>
+            </div>
+            <div className="hidden sm:block text-slate-600">•</div>
+            <div className="flex items-center gap-2">
+              <span className="text-xl">📍</span>
+              <span className="text-sm md:text-base">KLE Technological University, Belagavi</span>
+            </div>
+          </motion.div>
+
           {/* Event badges */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -142,7 +160,7 @@ export function HeroSection() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.5 }}
+            transition={{ duration: 0.6, delay: 0.55 }}
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
             <Button

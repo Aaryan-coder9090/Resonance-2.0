@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useRef } from "react"
 import { motion, useInView } from "framer-motion"
-import { Layers, FileText, Trophy, Wrench } from "lucide-react"
+import { Layers, FileText, Trophy, Wrench, Star } from "lucide-react"
 
 interface StatCardProps {
   icon: React.ReactNode
@@ -84,8 +84,8 @@ export function HighlightsSection() {
     },
     {
       icon: <Trophy className="w-6 h-6 text-yellow-400" />,
-      value: 2,
-      label: "Competitive Events",
+      value: "₹51,000",
+      label: "Prize Pool",
       color: "from-yellow-500 to-orange-500",
     },
     {

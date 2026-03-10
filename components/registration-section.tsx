@@ -11,8 +11,8 @@ const registrationCards = [
     teamSize: "1-4 members",
     entryFee: "400",
     buttonText: "Register for Transitron",
-    formLink: "TRANSITRON_FORM_LINK",
-    upiId: "ADD_UPI_ID_HERE",
+    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSf-15eD1no6gcXQgI64qtSKbW0wilgCXaC1iIhe8NJqMHAJzA/viewform",
+    upiId: "resonance@upi",
     icon: <Cpu className="w-8 h-8" />,
     gradient: "from-blue-500 to-cyan-500",
     bgGradient: "from-blue-500/10 to-cyan-500/10",
@@ -29,8 +29,8 @@ const registrationCards = [
     teamSize: "Maximum 3 members",
     entryFee: "250",
     buttonText: "Register for Spinovate",
-    formLink: "SPINOVATE_FORM_LINK",
-    upiId: "ADD_UPI_ID_HERE",
+    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSfTB7xCuB42qcg84LwDZyaBYUgAFxmYyuqUtEYvNlC30pbIQQ/viewform",
+    upiId: "resonance@upi",
     icon: <Lightbulb className="w-8 h-8" />,
     gradient: "from-purple-500 to-pink-500",
     bgGradient: "from-purple-500/10 to-pink-500/10",
@@ -83,11 +83,25 @@ export function RegistrationSection() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="max-w-3xl mx-auto mb-12"
         >
-          <div className="flex items-center justify-center gap-3 p-4 rounded-xl bg-amber-500/10 border border-amber-500/30">
-            <CreditCard className="w-5 h-5 text-amber-400 flex-shrink-0" />
-            <p className="text-amber-200 text-sm md:text-base text-center">
-              <span className="font-semibold">Important:</span> Complete the UPI payment first, then proceed to fill the registration form.
-            </p>
+          <div className="rounded-xl bg-slate-900/50 border border-slate-700/50 p-6">
+            <h3 className="text-white font-semibold text-lg mb-4 flex items-center gap-2">
+              <CreditCard className="w-5 h-5 text-blue-400" />
+              How to Register
+            </h3>
+            <ol className="space-y-3 text-slate-300">
+              <li className="flex gap-3">
+                <span className="text-blue-400 font-semibold flex-shrink-0">1.</span>
+                <span>Scan the UPI QR code and complete payment (Rs. 400 for Transitron, Rs. 250 for Spinovate)</span>
+              </li>
+              <li className="flex gap-3">
+                <span className="text-blue-400 font-semibold flex-shrink-0">2.</span>
+                <span>Fill the appropriate Google Form below with your team details</span>
+              </li>
+              <li className="flex gap-3">
+                <span className="text-blue-400 font-semibold flex-shrink-0">3.</span>
+                <span>Submit proof of payment if required during the form submission</span>
+              </li>
+            </ol>
           </div>
         </motion.div>
 

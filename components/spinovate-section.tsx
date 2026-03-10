@@ -1,7 +1,8 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { RotateCcw, Clock, Presentation, Users, Lightbulb, FileText, Ban, CheckCircle2, AlertCircle, Award, IndianRupee, Target, Shuffle, ChevronRight } from "lucide-react"
+import { RotateCcw, Clock, Presentation, Users, Lightbulb, FileText, Ban, CheckCircle2, AlertCircle, Award, IndianRupee, Target, Shuffle, ChevronRight, AlertTriangle } from "lucide-react"
+import { CountdownTimer } from "@/components/countdown-timer"
 
 export function SpinovateSection() {
   const baseProblems = [
@@ -85,6 +86,17 @@ export function SpinovateSection() {
               <span className="text-slate-300 text-sm">Interdisciplinary Teams Allowed</span>
             </div>
           </div>
+        </motion.div>
+
+        {/* Countdown Timer */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.05 }}
+          className="max-w-2xl mx-auto mb-20 p-6 rounded-2xl border border-purple-500/30 bg-slate-800/50 backdrop-blur-sm"
+        >
+          <CountdownTimer targetDate={new Date("2026-04-17")} eventName="Spinovate" />
         </motion.div>
 
         {/* Spinovate Process */}
@@ -209,6 +221,31 @@ export function SpinovateSection() {
                 </div>
               </div>
             </motion.div>
+          </div>
+        </motion.div>
+
+        {/* Problem Statement Notice */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.3 }}
+          className="max-w-4xl mx-auto mb-16"
+        >
+          <div className="rounded-2xl border border-orange-500/30 bg-orange-500/5 backdrop-blur-sm p-8">
+            <div className="flex gap-4">
+              <div className="flex-shrink-0">
+                <AlertTriangle className="w-6 h-6 text-orange-400 mt-1" />
+              </div>
+              <div>
+                <h3 className="text-xl font-bold text-white mb-2">Problem Statements for Spinovate</h3>
+                <p className="text-slate-300 leading-relaxed">
+                  Problem statements for Spinovate will not be disclosed beforehand. Participants will receive 
+                  their challenge during the event through the spinning wheel system. This ensures fairness and 
+                  equal opportunity for all teams to demonstrate their innovative problem-solving skills.
+                </p>
+              </div>
+            </div>
           </div>
         </motion.div>
 

@@ -1,7 +1,9 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { Zap, Cpu, Users, IndianRupee, CheckCircle2, Clock, FileCode, Wrench, Settings, ArrowRight, AlertTriangle, MonitorSmartphone, CircuitBoard, Lightbulb } from "lucide-react"
+import { Zap, Cpu, Users, IndianRupee, CheckCircle2, Clock, FileCode, Wrench, Settings, ArrowRight, AlertTriangle, MonitorSmartphone, CircuitBoard, Lightbulb, Download } from "lucide-react"
+import { Button } from "@/components/ui/button"
+import { CountdownTimer } from "@/components/countdown-timer"
 
 export function TransitronSection() {
   const simulationTools = [
@@ -83,6 +85,17 @@ export function TransitronSection() {
               <span className="text-slate-300 text-sm">Components Provided On-Site</span>
             </div>
           </div>
+        </motion.div>
+
+        {/* Countdown Timer */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.05 }}
+          className="max-w-2xl mx-auto mb-20 p-6 rounded-2xl border border-blue-500/30 bg-slate-800/50 backdrop-blur-sm"
+        >
+          <CountdownTimer targetDate={new Date("2026-04-16")} eventName="Transitron" />
         </motion.div>
 
         {/* Process Steps */}
@@ -311,6 +324,35 @@ export function TransitronSection() {
             </div>
           </motion.div>
         </div>
+
+        {/* Problem Statement Download */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.4 }}
+          className="max-w-4xl mx-auto mb-16"
+        >
+          <div className="rounded-2xl border border-blue-500/30 bg-gradient-to-br from-blue-500/5 to-cyan-500/5 backdrop-blur-sm p-8">
+            <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+              <div>
+                <h3 className="text-2xl font-bold text-white mb-2">Problem Statement Book</h3>
+                <p className="text-slate-400">
+                  Download the official Transitron problem statement book to understand the challenges and themes.
+                </p>
+              </div>
+              <Button
+                className="group relative overflow-hidden bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-500 hover:to-cyan-500 text-white font-semibold px-8 py-6 rounded-xl shadow-lg shadow-blue-500/25 transition-all duration-300 hover:shadow-blue-500/40 hover:scale-105 flex-shrink-0"
+                asChild
+              >
+                <a href="/transitron-problem-book.pdf" download>
+                  <Download className="w-5 h-5 mr-2" />
+                  Download PDF
+                </a>
+              </Button>
+            </div>
+          </div>
+        </motion.div>
 
         {/* Evaluation Criteria */}
         <motion.div
